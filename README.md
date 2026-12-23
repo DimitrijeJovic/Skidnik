@@ -18,7 +18,25 @@ Skidnik `v1.0.2` is built natively in Kotlin and Jetpack Compose for Android 10+
 
 ## Preview
 
-Brand and icon artwork only. Images are published for portfolio review and may not be copied, cropped, redistributed, or reused without written permission.
+Every app preview below uses Blender Foundation open movies as sample content and an embedded diagonal watermark. The interface is in Serbian. Images are published for portfolio review only and may not be copied, cropped, redistributed, or reused without written permission.
+
+<p align="center">
+  <img src="screenshots/mobile-home.png" alt="Home screen with an active download, its progress, and completed audio and video items" width="210" />
+  &nbsp;&nbsp;
+  <img src="screenshots/mobile-share-video.png" alt="Share sheet in Video mode with 1080p quality and AAC audio selected" width="210" />
+  &nbsp;&nbsp;
+  <img src="screenshots/mobile-share-audio.png" alt="Share sheet in Audio mode with the six output formats expanded and Original selected" width="210" />
+</p>
+
+<p align="center"><sub>Download queue and history · Share sheet for video · Share sheet for audio</sub></p>
+
+<p align="center">
+  <img src="screenshots/mobile-settings.png" alt="Settings with download folder, default quality, SponsorBlock, and download archive" width="210" />
+  &nbsp;&nbsp;
+  <img src="screenshots/mobile-engine.png" alt="Settings with yt-dlp engine version, app update check, and battery optimization" width="210" />
+</p>
+
+<p align="center"><sub>Storage and default quality · Engine and app updates</sub></p>
 
 <p align="center">
   <img src="screenshots/brand-preview.png" alt="Skidnik icon set with the main S-to-arrow mark, alternative mark, Android 13+ themed icon, and color palette" width="860" />
