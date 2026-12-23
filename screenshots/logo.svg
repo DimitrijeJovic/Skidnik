@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="1024" height="1024">
+  <defs>
+    <linearGradient id="skidnikBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171E29"/>
+      <stop offset="100%" stop-color="#0B0E14"/>
+    </linearGradient>
+  </defs>
+  <!-- Squircle obsidian base -->
+  <rect width="108" height="108" rx="26" fill="url(#skidnikBg)"/>
+  <rect x="0.8" y="0.8" width="106.4" height="106.4" rx="25.2" fill="none" stroke="#263040" stroke-width="1.6"/>
+
+  <!-- Primary Skidnik Mark (Koncept D v2 - optically centered): S flowing into Sky-Cyan download arrow -->
+  <path d="M 65.5 31 H 43.5 C 36.3 31 32.5 35.6 32.5 41.8 C 32.5 48 36.3 52.5 43.5 52.5 H 53.5"
+        fill="none" stroke="#E8EEF5" stroke-width="8.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 33.5 75.5 H 48"
+        fill="none" stroke="#E8EEF5" stroke-width="8.6" stroke-linecap="round"/>
+  <path d="M 53.5 52.5 C 62 52.5 66 57 66 64 V 75"
+        fill="none" stroke="#7CC4E0" stroke-width="8.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 56.5 66.5 L 66 76 L 75.5 66.5"
+        fill="none" stroke="#7CC4E0" stroke-width="8.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
